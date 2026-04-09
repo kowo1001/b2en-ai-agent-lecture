@@ -1,0 +1,37 @@
+openai==1.97.1
+langchain==0.3.26
+langchain-core==0.3.71
+langchain_community==0.3.27
+langchain-huggingface==0.3.1
+#PyPDFLoader
+pypdf==5.8.0
+#PyMuPDFLoader
+pymupdf==1.26.3
+#PDFPlumber
+pdfplumber==0.11.5
+pdfminer.six==20231228
+jq==1.10.0
+#excel
+unstructured==0.18.9
+openpyxl==3.1.5
+msoffcrypto-tool==5.4.2
+unstructured[all-docs]
+# word
+docx2txt==0.9
+# PPT
+python-pptx==1.0.2
+
+langchain-text-splitters==0.3.8
+tiktoken==0.9.0
+nltk==3.9.1
+konlpy==0.6.0
+chromadb[duckdb]==1.0.15
+
+sentence-transformers==5.0.0
+langchain-chroma==0.2.5
+rank_bm25==0.2.2
+# for lang graph
+grandalf==0.8
+
+langgraph==0.5.4
+graphviz==0.21
